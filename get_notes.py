@@ -12,7 +12,7 @@ for t in titles:
         "https://en.wikipedia.org/w/api.php",
         params={"action": "query", "prop": "extracts", "explaintext": 1,
                 "titles": t, "format": "json", "redirects": 1},
-        headers={"User-Agent": "NoteBotStudentProject/1.0"},
+        headers={"User-Agent": "Sourcewright/1.0 (https://github.com/harideepdesineni/sourcewright-rag)"},
     )
     page = list(r.json()["query"]["pages"].values())[0]
     all_text += page["title"] + "\n" + page.get("extract", "") + "\n\n"
