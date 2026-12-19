@@ -1,0 +1,82 @@
+[
+  {
+    "question": "Why can you read an array element by index so quickly?",
+    "key_phrase": "computed from its index"
+  },
+  {
+    "question": "How are multidimensional arrays laid out in memory?",
+    "key_phrase": "row-major"
+  },
+  {
+    "question": "What is a doubly linked list?",
+    "key_phrase": "previous node"
+  },
+  {
+    "question": "What is a circularly linked list?",
+    "key_phrase": "circularly linked"
+  },
+  {
+    "question": "What does LIFO mean for a stack?",
+    "key_phrase": "LIFO"
+  },
+  {
+    "question": "How can a stack be used to evaluate postfix expressions?",
+    "key_phrase": "postfix"
+  },
+  {
+    "question": "What does FIFO mean for a queue?",
+    "key_phrase": "FIFO"
+  },
+  {
+    "question": "What is a priority queue?",
+    "key_phrase": "priority queue"
+  },
+  {
+    "question": "What do enqueue and dequeue do?",
+    "key_phrase": "dequeue"
+  },
+  {
+    "question": "How does separate chaining handle hash collisions?",
+    "key_phrase": "stores multiple elements in the same slot using linked lists"
+  },
+  {
+    "question": "What is open addressing in a hash table?",
+    "key_phrase": "searches for the next available slot according to a probing sequence"
+  },
+  {
+    "question": "What is the load factor of a hash table?",
+    "key_phrase": "defined as the ratio of the number of stored elements"
+  },
+  {
+    "question": "What is the ordering property of a binary search tree?",
+    "key_phrase": "left subtree"
+  },
+  {
+    "question": "What is a self-balancing binary search tree?",
+    "key_phrase": "self-balancing"
+  },
+  {
+    "question": "How do you delete a node with two children in a binary search tree?",
+    "key_phrase": "successor"
+  },
+  {
+    "question": "What is the time complexity of merge sort?",
+    "key_phrase": "average and worst-case performance of O(n log n)"
+  },
+  {
+    "question": "Who invented merge sort?",
+    "key_phrase": "von Neumann"
+  },
+  {
+    "question": "Is merge sort a stable sort?",
+    "key_phrase": "relative order of equal elements is the same between the input and output"
+  },
+  {
+    "question": "Who developed quicksort?",
+    "key_phrase": "Tony Hoare"
+  },
+  {
+    "question": "How does quicksort choose a pivot?",
+    "key_phrase": "median of the first, middle and last element"
+  }
+]

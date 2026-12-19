@@ -1,0 +1,6 @@
+.env
+chroma_*/
+old/
+__pycache__/
+notes.txt
+.DS_Store
